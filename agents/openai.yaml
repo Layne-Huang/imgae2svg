@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image to Editable SVG"
+  short_description: "Convert images into editable SVG drawings"
+  default_prompt: "Use $image-to-editable-svg to convert this image into an editable SVG with editable text and shapes."
